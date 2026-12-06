@@ -1,0 +1,23 @@
+{
+  "name": "universityplan",
+  "displayName": "UniversityPlan.ca",
+  "version": "1.0.0",
+  "description": "Look up Canadian university admission requirements, check Grade 12 courses against a program and plan application deadlines, from checked data on about 3,500 programs at 100 universities.",
+  "author": {
+    "name": "UniversityPlan.ca",
+    "email": "hello@universityplan.ca",
+    "url": "https://universityplan.ca"
+  },
+  "homepage": "https://universityplan.ca/connect/",
+  "repository": "https://github.com/UniversityPlan/universityplan-claude",
+  "license": "MIT",
+  "keywords": [
+    "university",
+    "admissions",
+    "canada",
+    "ouac",
+    "grade-12",
+    "education",
+    "parents"
+  ]
+}

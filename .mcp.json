@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "universityplan": {
+      "type": "http",
+      "url": "https://mcp.universityplan.ca/mcp"
+    }
+  }
+}
